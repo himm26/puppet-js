@@ -1,0 +1,6 @@
+puppet-js
+
+Parts of the motion joining (one Hermite curve per field through its keys with Catmull-Rom slopes and flat keys,
+per-part lag, automatic anticipation and settle, start and stop clips for walks and runs) follow techniques and
+numbers from CharAI (https://github.com/riponcm/CharAI), Copyright 2026 riponcm and the CharAI contributors, licensed
+under the Apache License, Version 2.0. The code here is our own TypeScript, written for this library's 3D skeleton.

@@ -1,0 +1,33 @@
+// puppet-js: define a character once as data, then direct it with short code.
+
+export {defineMove} from './motion/moves';
+export {moves, moveList} from './moves';
+export type {Move} from './motion/moves';
+export {kf, ease} from './motion/kit';
+export type {SideName} from './motion/timeline';
+export {character, Character as Timeline, contact, sceneView, sitSpot, byDepth, depthOf, gaitSpeed, travelPx, speedOf} from './motion/timeline';
+export type {Frame, CharacterOpts, Timing, Seat, SitOpts, StandOpts, GaitOpts, Stride, GaitKind, Speed, JumpOpts, StepOpts, HoldOpts, Target, LookOpts, Pt, Mood, MoodName} from './motion/timeline';
+export {camera} from './scene/camera';
+export type {Stage} from './scene/camera';
+export {ground, block, ramp, stairs} from './scene/ground';
+export type {Ground, GroundShape, GroundEdge} from './scene/ground';
+export {solve} from './body/skeleton';
+export type {Solved, Placement, Joint} from './body/skeleton';
+export {stand, mixPose} from './body/pose';
+export type {Pose, Limb, Hand, HandPose, Side} from './body/pose';
+export {faces, mixFace} from './head/expressions';
+export type {Face} from './head/expressions';
+export {daylight} from './scene/light';
+export type {Light, Glow} from './scene/light';
+export type {Skin, BodyShape, HeadShape, Palette} from './types';
+export {Character as CharacterView} from './draw/Character';
+export type {Held} from './draw/Character';
+export {heldIn} from './draw/grips';
+export type {Thing, Grip, Holding} from './draw/grips';
+export type {Finger, HandTweak, HandShape} from './body/pose';
+export {Debug} from './draw/Debug';
+export {GroundOutline} from './draw/GroundOutline';
+export {makeBody, makePosture, placeScale, applyPosture} from './body/build';
+export type {BodySpec} from './body/build';
+export {makeHead} from './head/makeHead';
+export type {HeadSpec} from './head/makeHead';

@@ -1,0 +1,52 @@
+# puppet-js
+
+> A 2D character library for code-made videos: a character is defined once as data, and each scene says what it does with frame-pure calls. Written for AI agents as the main user. Start with docs/spec.md.
+
+## Start here
+
+- [SKILL.md](SKILL.md): when to use the library, the check loop, the three rules that cause most mistakes
+- [docs/spec.md](docs/spec.md): the whole vocabulary in about 1,000 tokens (`scripts/spec.sh` prints it)
+- [docs/for-agents.md](docs/for-agents.md): the long reference, one section per topic, with ranges and known limits
+- [GLOSSARY.md](GLOSSARY.md): the terms (control, channel, move, beat, Underneath, ...)
+
+## Docs
+
+- [README.md](README.md): what the library is and how to install and use it
+- [docs/for-moves.md](docs/for-moves.md): writing your own named move
+- [docs/rendering.md](docs/rendering.md): drawing and rendering notes
+- [docs/history-handoff.md](docs/history-handoff.md): how the library got here
+- [TODO.md](TODO.md): what is next
+
+## Decisions (docs/adr)
+
+- [docs/adr/0001-named-moves-are-recipes-over-one-list-of-controls.md](docs/adr/0001-named-moves-are-recipes-over-one-list-of-controls.md): Named moves are recipes over one list of controls
+- [docs/adr/0002-ai-agents-are-the-main-user.md](docs/adr/0002-ai-agents-are-the-main-user.md): AI agents are the main user
+- [docs/adr/0003-an-agent-can-make-the-character-do-anything.md](docs/adr/0003-an-agent-can-make-the-character-do-anything.md): An agent can make the character do anything
+
+## Research
+
+- [docs/research/motion-libraries.md](docs/research/motion-libraries.md): Research: libraries for smoother character motion
+- [docs/research/talking.md](docs/research/talking.md): Talking: mouth shapes, speech gestures, listener behaviour
+- [docs/research/walk-run.md](docs/research/walk-run.md): Human walk and run: ground truth for a procedural 2D gait
+
+## Proofs (a Remotion composition each; `scripts/still.sh <Name> 0` writes the still sheet to out/)
+
+- [playground/ActProof.tsx](playground/ActProof.tsx): press, write, unlock (plan 4, ticket 06): an elevator button pressed standing, a few words written seated at a desk, a key
+- [playground/BeatProof.tsx](playground/BeatProof.tsx): Quality proof sheet (ticket 10): Leela's built-in jump against the calm jump at their beat frames, and a plain walk
+- [playground/FollowProof.tsx](playground/FollowProof.tsx): Follow (plan 4, ticket 01): a high shelf, a far reach and the floor, each as the arm alone (follow 0) and with the body
+- [playground/GroundProof.tsx](playground/GroundProof.tsx): Plan 3, ticket 10: the quality proof. Kai jumps down off a 1 m ledge, jumps up onto a knee-high box and steps up a
+- [playground/PickProof.tsx](playground/PickProof.tsx): pickUp and putDown (plan 4, ticket 05): a cup off a table with one hand, a box off the floor with both hands, the box put
+- [playground/ReachProof.tsx](playground/ReachProof.tsx): Plan 4, ticket 09: the quality proof. Four scenes in a staged room (metres; the library knows only points, the scene draws
+- [playground/TwoHandedProof.tsx](playground/TwoHandedProof.tsx): Two-handed holds (plan 4, ticket 04): a box set low, a box walked with, a tray walked with, at frames through each.
+- [playground/WithProof.tsx](playground/WithProof.tsx): `with` (plan 4, ticket 03): the index fingertip on a button, a pinch on a coin, a pen tip at 45 degrees on a point and a
+
+## Check scenes (playground/checkScenes.ts; `scripts/scene.sh <name>` builds, checks and writes the sheet)
+
+- jumpTuned, walkTuned, stir, wave, ledgeWalk, toesInBlock, hoverOnBlock, blockCam, stairsCam, drop05, drop10, drop15, reachShelf, reachIndex, reachIndexKnocked, reachSeated, tooFar
+
+## Scripts
+
+- [scripts/scene.sh](scripts/scene.sh): one call: build a scene, check it (quiet, delta), write the sheet
+- [scripts/report.sh](scripts/report.sh): the quiet check alone (`--full`, `--all`, `--fresh`)
+- [scripts/spec.sh](scripts/spec.sh): print docs/spec.md
+- [scripts/check.sh](scripts/check.sh): run before every commit
