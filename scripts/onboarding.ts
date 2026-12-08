@@ -36,6 +36,8 @@ export const llmsTxt = (): string => {
     '## Docs',
     '',
     '- [README.md](README.md): what the library is and how to install and use it',
+    '- [docs/guide.md](docs/guide.md): grips, direct control, talking, styles, the scene camera',
+    '- [docs/architecture.md](docs/architecture.md): the folders and the known limits',
     '- [docs/for-moves.md](docs/for-moves.md): writing your own named move',
     '- [docs/rendering.md](docs/rendering.md): drawing and rendering notes',
     '- [docs/history-handoff.md](docs/history-handoff.md): how the library got here',
