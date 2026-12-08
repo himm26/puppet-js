@@ -11,6 +11,41 @@ Status: **v0.4, experimental.** The API may still change.
 - **Plugins:** [plugins/stage-moves](plugins/stage-moves/README.md) adds moonwalk, jumps, dance and fight moves without touching the library.
 - **License:** [MIT](LICENSE)
 
+## Meet Kai and Mira
+
+Five characters ship with the library (Kai, Mira, Leela, Dev and Him). Two of them, as profile cards: the body from five sides, in motion, the lineup, and every face.
+
+| | Kai | Mira |
+|---|---|---|
+| Height | 172 cm | 164 cm |
+| Age and build | adult, slim | 22, slim |
+| Clothes | oversized hoodie, relaxed trousers, sneakers | coral t-shirt, indigo midi skirt, white canvas sneakers |
+
+![Kai's profile card](docs/img/profile-kai.jpg)
+
+![Mira's profile card](docs/img/profile-mira.jpg)
+
+## What they can do
+
+Every character can do all of this. Each action is one call, and you can drive any joint yourself when you need to.
+
+| Group | Actions |
+|---|---|
+| Move | `stand`, `sit`, `walk`, `run`, `jump`, `step`, `pause` |
+| Arms and hands | `wave`, `reach`, `hold`, `carry`, `give`, `drink`, `rest`, `hand` |
+| Objects | `pickUp`, `putDown`, `press`, `write`, `unlock` (shipped moves, used with `.do`) |
+| Face and eyes | `face` (neutral, tired, happy, surprised, effort, guilty, angry, sad, sceptical), `look`, `mood` (neutral, tired, alert, heavy) |
+| Talking and others | `say` (the mouth follows a voice clip), `listen`, `react('startle')` |
+| Your own control | `arm`, `pose`, `every`, and `defineMove` to name a move of your own |
+| Plugin: [stage-moves](plugins/stage-moves/README.md) | `moonwalk`, `starJump`, `tuckJump`, `spinJump`, `splitLeap`, `heroLand`, `groove`, `disco`, `robot`, `guard`, `jab`, `cross`, `kick`, `block`, `dodge`, `combo` |
+
+```ts
+kai.at(0).walk({to: door}).at(120).wave('R').face('happy')
+mira.at(60).sit(sofa).at(100).drink('R', 'cup').look(kai.head())
+```
+
+Full list with every option: [docs/for-agents.md](docs/for-agents.md).
+
 ## What a scene looks like
 
 ```ts
