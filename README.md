@@ -69,7 +69,6 @@ The full version of this scene is `playground/FiveMore.tsx`.
 
 ## What it does
 
-- **Actions:** stand, sit, walk, run, jump, hold, carry, give, reach, drink, wave, rest, look, face, pose, mood, react.
 - **Walk and run with a speed** (stroll to brisk, jog to sprint). Planted feet do not slide.
 - **Smoothing:** every body part follows its target through a spring, so moves overlap and nothing stops dead. `smooth` per character, `.snap()` for sharp moments.
 - **Any view:** a 3D skeleton projected to 2D, so a character can face any direction.
